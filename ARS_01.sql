@@ -1,0 +1,40 @@
+CREATE DATABASE ARS;
+USE ARS;
+
+CREATE TABLE AdminSignup (
+ID VARCHAR(100) PRIMARY KEY, 
+name VARCHAR(100), 
+age VARCHAR(100),
+email VARCHAR(100), 
+password VARCHAR(100)
+); 
+
+CREATE TABLE cusignup(
+ID INT AUTO_INCREMENT PRIMARY KEY,
+username VARCHAR(100), 
+age VARCHAR(100), 
+passport VARCHAR(100),
+email VARCHAR(100), 
+password VARCHAR(100)
+)AUTO_INCREMENT = 1000;
+
+CREATE TABLE intFlights (
+flightid VARCHAR(100), 
+airline VARCHAR(100), 
+origin VARCHAR(100), 
+destination VARCHAR(100), 
+depTime VARCHAR(100), 
+arrTime VARCHAR(100), 
+price VARCHAR(100)
+)AUTO_INCREMENT = 2000;
+
+CREATE TABLE domflights (
+flightid INT AUTO_INCREMENT PRIMARY KEY, 
+airline VARCHAR(100), 
+origin VARCHAR(100), 
+destination VARCHAR(100), 
+depTime VARCHAR(100), 
+arrTime VARCHAR(100), 
+price VARCHAR(100)
+)AUTO_INCREMENT = 2000;
+
